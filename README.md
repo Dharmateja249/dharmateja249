@@ -1,10 +1,12 @@
-# Hi, I’m Dharmateja Golla
+# ![Dharmateja Golla — Backend Engineering and Generative AI](banner.png)
 
 I’m a Computer Science student at BVRIT graduating in 2027. I build backend systems and AI applications. Two questions I’ve been working on lately are how to trace an AI answer back to its source and when to let an AI agent act on a payment.
 
 I’m looking for **software engineering and GenAI internships and entry-level roles**.
 
 [Portfolio](https://dharmateja249.github.io/Dharmateja249-portfolio/) · [LinkedIn](https://www.linkedin.com/in/golladharmateja/) · [Email](mailto:23211a0599@gmail.com)
+
+![C++](https://img.shields.io/badge/C%2B%2B-104441?style=flat&logo=cplusplus&logoColor=91F5DE) ![Python](https://img.shields.io/badge/Python-104441?style=flat&logo=python&logoColor=91F5DE) ![FastAPI](https://img.shields.io/badge/FastAPI-104441?style=flat&logo=fastapi&logoColor=91F5DE) ![Node.js](https://img.shields.io/badge/Node.js-104441?style=flat&logo=nodejs&logoColor=91F5DE) ![Express.js](https://img.shields.io/badge/Express.js-104441?style=flat&logo=expressjs&logoColor=91F5DE) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-104441?style=flat&logo=postgresql&logoColor=91F5DE) ![MongoDB](https://img.shields.io/badge/MongoDB-104441?style=flat&logo=mongodb&logoColor=91F5DE)
 
 ## Selected projects
 
