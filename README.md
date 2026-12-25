@@ -1,4 +1,4 @@
-# ![Dharmateja Golla — Backend Engineering and Generative AI](banner.png)
+# ![DharmaTeja Golla — Backend Engineering and Generative AI](banner.png)
 
 I’m a Computer Science student at BVRIT graduating in 2027. I build backend systems and AI applications. Two questions I’ve been working on lately are how to trace an AI answer back to its source and when to let an AI agent act on a payment.
 
